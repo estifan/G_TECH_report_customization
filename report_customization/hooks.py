@@ -5,6 +5,9 @@ app_description = "Customization for Reports"
 app_email = "peopleware@gmail.com"
 app_license = "mit"
 
+
+after_install = "report_customization.report_customization.add.after_install"
+
 # Apps
 # ------------------
 
